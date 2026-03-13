@@ -31,3 +31,6 @@ Link naar de dev-sectie :[[Dev Guide]]
 
 
 ## Externe linken
+
+* [Github guides](https://guides.github.com)
+* [Formula 1 official page](https://www.formula1.com)
