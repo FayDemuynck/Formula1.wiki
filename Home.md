@@ -24,3 +24,10 @@
 * een rijdersklassement bekijken
 
 * een willekeurige racer uit een renstal weergeven (uitbreiding)
+
+## Interne navigatie
+
+Link naar de dev-sectie :[[devguides]] 
+
+
+## Externe linken
