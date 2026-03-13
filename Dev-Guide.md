@@ -15,6 +15,4 @@ Voorbeelden:
 
 * klassement berekenen
 
-Zie ook:
-
-→ [[Home]]
+Zie ook: [[Home]]
