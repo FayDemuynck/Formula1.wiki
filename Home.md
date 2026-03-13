@@ -27,7 +27,7 @@
 
 ## Interne navigatie
 
-Link naar de dev-sectie :[[DevGuide]] 
+Link naar de dev-sectie :[[Dev Guide]] 
 
 
 ## Externe linken
